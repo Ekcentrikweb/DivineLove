@@ -26,4 +26,11 @@ Building for: own business (owner). Started 2026-12-14.
 - Has a day job. Unreachable while at that job, while cooking, and while running an event.
 - Design implication: growth (leads, inquiries, follow-up, content) matters more than ops. Fast inquiry response matters because the owner is often unreachable.
 
+## The inbox (owner, 2026-12-14)
+- Mailboxes: auroragreenchefs@gmail.com (Gmail, connects in one click), plus monique@ and contact@auroragreenchefs.com on the website host's email (not Gmail).
+- Kylon's router reads one mailbox, so plan for Gmail as the main inbox, with the host mailboxes forwarding into it (untested: needs a check step and a fallback).
+- A normal week: website inquiry forms, shop orders, payment notices, suppliers, newsletters, sales pitches.
+- Nothing dreaded, no stock replies named.
+
 ## Open questions
+- Which mailbox receives the website form and shop order emails?
