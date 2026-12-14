@@ -19,4 +19,11 @@ Building for: own business (owner). Started 2026-12-14.
 - Socials: Instagram @auroragreenchefs, YouTube. Has a blog.
 - Hiring/job page: catering event operations captain.
 
+## The business (owner, 2026-12-14)
+- Solo: just the owner for now; plans to train and hire chefs later.
+- Volume: about 5 catering jobs and cooking demos in all of 2026; nothing booked for the rest of the year. Main goal is to grow bookings.
+- Restarted in CT in 2024; previously ran the business in Atlanta, GA.
+- Has a day job. Unreachable while at that job, while cooking, and while running an event.
+- Design implication: growth (leads, inquiries, follow-up, content) matters more than ops. Fast inquiry response matters because the owner is often unreachable.
+
 ## Open questions
